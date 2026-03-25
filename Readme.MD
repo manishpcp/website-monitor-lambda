@@ -320,8 +320,3 @@ MIT License — free to use, modify, and distribute.
 
 Pull requests welcome! Please open an issue first to discuss major changes.
 
-```
-
-***
-
-
