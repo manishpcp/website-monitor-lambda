@@ -26,7 +26,7 @@ Browser → Lambda Function URL → website-uptime-dashboard
 └── DynamoDB scan → HTML page
 
 ```
-
+![Dashboard](https://pravin-portfolio-manish-useast1.s3.us-east-1.amazonaws.com/dashboard.jpg)
 ---
 
 ## ✨ Features
